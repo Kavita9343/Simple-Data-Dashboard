@@ -37,9 +37,9 @@ Interactive section to plot line charts.
 Users choose which columns represent the X-axis and Y-axis.
 
 Generates a clean Streamlit line chart dynamically based on filtered data.
----
-🖼️ Workflow
 
+🖼️ Workflow
+---
 Upload a CSV file
 
 View data preview and summary
@@ -49,9 +49,9 @@ Select a column to filter by
 Choose X and Y columns for visualization
 
 Click “Generate Plot” to view the line chart
----
-🧠 Technologies Used
 
+🧠 Technologies Used
+---
 Streamlit → For interactive UI and dashboard framework
 
 Pandas → For data manipulation and analysis
