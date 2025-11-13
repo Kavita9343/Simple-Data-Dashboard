@@ -3,9 +3,9 @@
 
 This app is an interactive data exploration tool built using Streamlit, Pandas, and Matplotlib.
 It allows users to upload a CSV file, analyze, filter, and visualize data — all within a simple, browser-based dashboard.
----
-⚙️ Key Features
 
+⚙️ Key Features
+---
 📁 File Upload
 
 Users can upload any .csv dataset.
